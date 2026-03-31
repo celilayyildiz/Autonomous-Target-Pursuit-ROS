@@ -1,8 +1,8 @@
 
 
-![Demo](video.gif)
 
-I use Docker and DevContainer
+
+
 
 ## Project Description
 Directory Structure
